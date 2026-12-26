@@ -1,4 +1,4 @@
-# Clinical Multimodal LLM Pipeline for EHR Summarization and Contradiction Detection
+# Clinical Note Retrieval and Contradiction Detection
 
 [![Tests](https://github.com/Sabit400/clinical-rag-contradiction/actions/workflows/tests.yml/badge.svg)](https://github.com/Sabit400/clinical-rag-contradiction/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
