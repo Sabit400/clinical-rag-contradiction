@@ -1,5 +1,8 @@
 # Clinical Multimodal LLM Pipeline for EHR Summarization and Contradiction Detection
 
+[![Tests](https://github.com/Sabit400/clinical-rag-contradiction/actions/workflows/tests.yml/badge.svg)](https://github.com/Sabit400/clinical-rag-contradiction/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Status:** Independent ongoing research / applied project. Not yet submitted for peer review.
 
 **Author:** Sabit Md Asad ([sabitpe97.com](https://sabitpe97.com) · [GitHub](https://github.com/Sabit400) · [ResearchGate](https://researchgate.net/profile/Sabit-Md-Asad-2))
@@ -104,6 +107,10 @@ be evaluated quantitatively rather than only demonstrated qualitatively.
 
 Full data: [`results/contradiction_detection_metrics.json`](results/contradiction_detection_metrics.json).
 
+**Read these scores with care.** The detector's patterns were written for the same
+note templates the generator uses, so the scores show that the conflict logic
+works, not how it would perform on real clinical text.
+
 **Root cause of the 2 missed cases (investigated, not guessed):** both false
 negatives are medication contradictions where the injected discontinuation
 occurs in the patient's *final* note. In that specific situation, there is
@@ -161,14 +168,18 @@ clinical-rag-contradiction/
 ├── prototype/
 │   └── app.py                          # FastAPI query + contradiction-check service
 ├── results/                            # evaluation metrics
+├── tests/                      # pytest suite, also run on GitHub
 ├── requirements.txt
+├── requirements-dev.txt         # adds the test tools
 └── README.md
 ```
 
 ## Running it yourself
 
 ```bash
-pip install -r requirements.txt
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m pytest
 
 # 1. Generate the synthetic clinical corpus
 python data/generate_data.py
@@ -192,6 +203,8 @@ cd prototype && uvicorn app:app --reload --port 8003
 
 ## Known limitations
 
+- **Weak query ranking.** Notes from one patient share the same template, so
+  retrieval scores are often tied and the ranking carries little information.
 - **No real LLM in the loop**, for the environment reasons stated above. The
   generation layer is extractive, not generative, and the retrieval layer
   uses TF-IDF, not dense neural embeddings. Both are documented, honest,
@@ -217,3 +230,7 @@ demonstrate applied, reproducible capability in retrieval-augmented systems
 and rule-based clinical NLP — rather than a replication of any specific
 published study. All code, data generation, and results in this repository
 are original work produced for this project.
+
+## License
+
+[MIT](LICENSE)
