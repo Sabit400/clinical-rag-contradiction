@@ -1,0 +1,1388 @@
+[
+  {
+    "patient_id": "PT0000",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0000, Visit 1.\nVitals: BP 143/86, HR 94, Temp 36.8C, SpO2 99%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Atorvastatin 20mg nightly; Warfarin 5mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0000",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0000, Visit 2.\nVitals: BP 130/76, HR 66, Temp 36.8C, SpO2 99%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Atorvastatin 20mg nightly; Warfarin 5mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0000",
+    "note_index": 2,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0000, Visit 3.\nVitals: BP 146/81, HR 78, Temp 36.5C, SpO2 94%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Atorvastatin 20mg nightly; Warfarin 5mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0000",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0000, Visit 4.\nVitals: BP 149/66, HR 98, Temp 36.8C, SpO2 98%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly; Warfarin 5mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0001",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0001, Visit 1.\nVitals: BP 128/79, HR 60, Temp 36.9C, SpO2 98%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily; Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0001",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0001, Visit 2.\nVitals: BP 151/87, HR 75, Temp 36.6C, SpO2 99%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily; Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0001",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0001, Visit 3.\nVitals: BP 123/67, HR 80, Temp 37.1C, SpO2 96%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily; Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0001",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0001, Visit 4.\nVitals: BP 139/79, HR 73, Temp 37.0C, SpO2 95%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Lisinopril discontinued due to adverse effect.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0002, Visit 1.\nVitals: BP 145/90, HR 76, Temp 36.9C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0002, Visit 2.\nVitals: BP 136/69, HR 97, Temp 36.8C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0002, Visit 3.\nVitals: BP 144/88, HR 89, Temp 36.4C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0002, Visit 4.\nVitals: BP 132/78, HR 81, Temp 36.7C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0002, Visit 5.\nVitals: BP 110/78, HR 89, Temp 37.1C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 5,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0002, Visit 6.\nVitals: BP 108/87, HR 85, Temp 37.0C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 6,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0002, Visit 7.\nVitals: BP 132/88, HR 72, Temp 36.7C, SpO2 96%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0002",
+    "note_index": 7,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0002, Visit 8.\nVitals: BP 154/71, HR 70, Temp 36.4C, SpO2 96%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0003",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0003, Visit 1.\nVitals: BP 130/88, HR 104, Temp 36.7C, SpO2 97%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0003",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0003, Visit 2.\nVitals: BP 145/74, HR 65, Temp 36.7C, SpO2 94%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0003",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0003, Visit 3.\nVitals: BP 143/86, HR 90, Temp 36.7C, SpO2 96%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0003",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0003, Visit 4.\nVitals: BP 130/93, HR 65, Temp 36.9C, SpO2 96%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0004",
+    "note_index": 0,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0004, Visit 1.\nVitals: BP 109/75, HR 63, Temp 36.5C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0004",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0004, Visit 2.\nVitals: BP 129/85, HR 79, Temp 37.2C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0004",
+    "note_index": 2,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0004, Visit 3.\nVitals: BP 143/72, HR 91, Temp 36.5C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0004",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0004, Visit 4.\nVitals: BP 108/67, HR 79, Temp 37.1C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0004",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0004, Visit 5.\nVitals: BP 115/86, HR 72, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0004",
+    "note_index": 5,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0004, Visit 6.\nVitals: BP 128/90, HR 58, Temp 36.6C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0005",
+    "note_index": 0,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0005, Visit 1.\nVitals: BP 125/88, HR 59, Temp 37.2C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0005",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0005, Visit 2.\nVitals: BP 138/69, HR 89, Temp 36.4C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0005",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0005, Visit 3.\nVitals: BP 113/73, HR 101, Temp 36.7C, SpO2 96%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0005",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0005, Visit 4.\nVitals: BP 135/82, HR 71, Temp 36.4C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0005",
+    "note_index": 4,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0005, Visit 5.\nVitals: BP 129/79, HR 94, Temp 37.1C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Levothyroxine discontinued due to adverse effect.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0005",
+    "note_index": 5,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0005, Visit 6.\nVitals: BP 138/79, HR 78, Temp 36.5C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0005",
+    "note_index": 6,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0005, Visit 7.\nVitals: BP 128/89, HR 70, Temp 36.6C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0006",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0006, Visit 1.\nVitals: BP 112/74, HR 84, Temp 36.3C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0006",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0006, Visit 2.\nVitals: BP 110/73, HR 69, Temp 37.3C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0006",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0006, Visit 3.\nVitals: BP 143/74, HR 63, Temp 36.7C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0006",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0006, Visit 4.\nVitals: BP 116/66, HR 64, Temp 37.4C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0006",
+    "note_index": 4,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0006, Visit 5.\nVitals: BP 146/78, HR 95, Temp 36.5C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0006",
+    "note_index": 5,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0006, Visit 6.\nVitals: BP 136/73, HR 87, Temp 36.8C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0007, Visit 1.\nVitals: BP 112/91, HR 62, Temp 36.8C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 1,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0007, Visit 2.\nVitals: BP 149/68, HR 82, Temp 37.2C, SpO2 94%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0007, Visit 3.\nVitals: BP 121/84, HR 77, Temp 36.9C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0007, Visit 4.\nVitals: BP 142/76, HR 70, Temp 36.4C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0007, Visit 5.\nVitals: BP 106/68, HR 61, Temp 36.7C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 5,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0007, Visit 6.\nVitals: BP 113/76, HR 86, Temp 36.5C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 6,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0007, Visit 7.\nVitals: BP 154/88, HR 73, Temp 36.8C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0007",
+    "note_index": 7,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0007, Visit 8.\nVitals: BP 112/93, HR 58, Temp 37.2C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0008",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0008, Visit 1.\nVitals: BP 114/90, HR 95, Temp 37.1C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Albuterol 90mcg PRN.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0008",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0008, Visit 2.\nVitals: BP 146/68, HR 78, Temp 36.9C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Albuterol 90mcg PRN.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0008",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0008, Visit 3.\nVitals: BP 124/94, HR 72, Temp 37.1C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Albuterol 90mcg PRN.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0008",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0008, Visit 4.\nVitals: BP 120/93, HR 82, Temp 36.6C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Albuterol 90mcg PRN.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0009",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0009, Visit 1.\nVitals: BP 153/69, HR 86, Temp 36.5C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Metformin 500mg BID.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0009",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0009, Visit 2.\nVitals: BP 126/79, HR 87, Temp 36.9C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Metformin 500mg BID.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0009",
+    "note_index": 2,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0009, Visit 3.\nVitals: BP 110/73, HR 96, Temp 36.6C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Metformin 500mg BID.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0009",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0009, Visit 4.\nVitals: BP 121/80, HR 93, Temp 36.6C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Metformin 500mg BID.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0009",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0009, Visit 5.\nVitals: BP 123/92, HR 78, Temp 36.8C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Metformin 500mg BID.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0009",
+    "note_index": 5,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0009, Visit 6.\nVitals: BP 118/78, HR 82, Temp 36.4C, SpO2 95%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Atorvastatin 20mg nightly; Metformin 500mg BID.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0010, Visit 1.\nVitals: BP 146/74, HR 72, Temp 36.7C, SpO2 99%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Albuterol 90mcg PRN.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0010, Visit 2.\nVitals: BP 134/69, HR 65, Temp 36.8C, SpO2 95%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Warfarin discontinued due to adverse effect.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 2,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0010, Visit 3.\nVitals: BP 110/81, HR 58, Temp 36.7C, SpO2 95%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Albuterol 90mcg PRN.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0010, Visit 4.\nVitals: BP 146/66, HR 78, Temp 37.1C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Albuterol 90mcg PRN.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 4,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0010, Visit 5.\nVitals: BP 124/89, HR 72, Temp 36.8C, SpO2 98%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Albuterol 90mcg PRN.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 5,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0010, Visit 6.\nVitals: BP 144/90, HR 83, Temp 36.8C, SpO2 94%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Albuterol 90mcg PRN.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 6,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0010, Visit 7.\nVitals: BP 117/84, HR 84, Temp 36.9C, SpO2 95%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Albuterol 90mcg PRN.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0010",
+    "note_index": 7,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0010, Visit 8.\nVitals: BP 105/76, HR 101, Temp 36.5C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Albuterol 90mcg PRN.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0011",
+    "note_index": 0,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0011, Visit 1.\nVitals: BP 150/72, HR 104, Temp 36.7C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0011",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0011, Visit 2.\nVitals: BP 136/84, HR 86, Temp 36.8C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0011",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0011, Visit 3.\nVitals: BP 131/74, HR 82, Temp 37.2C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0011",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0011, Visit 4.\nVitals: BP 144/76, HR 90, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0012",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0012, Visit 1.\nVitals: BP 123/87, HR 73, Temp 36.8C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0012",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0012, Visit 2.\nVitals: BP 116/73, HR 95, Temp 37.0C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0012",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0012, Visit 3.\nVitals: BP 129/88, HR 73, Temp 36.9C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0012",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0012, Visit 4.\nVitals: BP 129/84, HR 67, Temp 36.7C, SpO2 98%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0013",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0013, Visit 1.\nVitals: BP 148/92, HR 64, Temp 37.2C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0013",
+    "note_index": 1,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0013, Visit 2.\nVitals: BP 136/86, HR 85, Temp 36.3C, SpO2 94%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0013",
+    "note_index": 2,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0013, Visit 3.\nVitals: BP 111/93, HR 103, Temp 36.6C, SpO2 96%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0013",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0013, Visit 4.\nVitals: BP 127/88, HR 104, Temp 36.5C, SpO2 98%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0013",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0013, Visit 5.\nVitals: BP 117/86, HR 85, Temp 36.6C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0013",
+    "note_index": 5,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0013, Visit 6.\nVitals: BP 113/70, HR 64, Temp 37.0C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0013",
+    "note_index": 6,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0013, Visit 7.\nVitals: BP 128/85, HR 82, Temp 36.8C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0014",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0014, Visit 1.\nVitals: BP 141/67, HR 80, Temp 37.1C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0014",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0014, Visit 2.\nVitals: BP 143/71, HR 89, Temp 37.1C, SpO2 98%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0014",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0014, Visit 3.\nVitals: BP 145/87, HR 87, Temp 36.5C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0014",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0014, Visit 4.\nVitals: BP 120/74, HR 65, Temp 36.9C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0014",
+    "note_index": 4,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0014, Visit 5.\nVitals: BP 132/78, HR 92, Temp 37.2C, SpO2 96%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0014",
+    "note_index": 5,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0014, Visit 6.\nVitals: BP 132/93, HR 101, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Lisinopril discontinued due to adverse effect.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0014",
+    "note_index": 6,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0014, Visit 7.\nVitals: BP 111/76, HR 88, Temp 37.1C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0015, Visit 1.\nVitals: BP 134/65, HR 90, Temp 36.8C, SpO2 94%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0015, Visit 2.\nVitals: BP 141/89, HR 78, Temp 36.3C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 2,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0015, Visit 3.\nVitals: BP 127/65, HR 72, Temp 37.0C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0015, Visit 4.\nVitals: BP 132/68, HR 76, Temp 36.8C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0015, Visit 5.\nVitals: BP 119/88, HR 97, Temp 37.0C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 5,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0015, Visit 6.\nVitals: BP 106/84, HR 64, Temp 37.0C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 6,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0015, Visit 7.\nVitals: BP 149/90, HR 59, Temp 36.6C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Metformin discontinued due to adverse effect.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0015",
+    "note_index": 7,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0015, Visit 8.\nVitals: BP 147/88, HR 95, Temp 36.7C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0016",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0016, Visit 1.\nVitals: BP 153/72, HR 71, Temp 36.6C, SpO2 99%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0016",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0016, Visit 2.\nVitals: BP 145/94, HR 101, Temp 36.9C, SpO2 99%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0016",
+    "note_index": 2,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0016, Visit 3.\nVitals: BP 145/90, HR 78, Temp 36.6C, SpO2 94%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0016",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0016, Visit 4.\nVitals: BP 111/85, HR 81, Temp 37.2C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0016",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0016, Visit 5.\nVitals: BP 109/90, HR 79, Temp 36.4C, SpO2 94%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Metformin 500mg BID.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0017",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0017, Visit 1.\nVitals: BP 130/66, HR 61, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0017",
+    "note_index": 1,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0017, Visit 2.\nVitals: BP 149/78, HR 91, Temp 37.1C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0017",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0017, Visit 3.\nVitals: BP 143/70, HR 75, Temp 36.6C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0017",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0017, Visit 4.\nVitals: BP 144/72, HR 87, Temp 36.9C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of type 2 diabetes mellitus, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0018",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0018, Visit 1.\nVitals: BP 152/69, HR 64, Temp 36.8C, SpO2 98%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0018",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0018, Visit 2.\nVitals: BP 150/79, HR 64, Temp 36.8C, SpO2 94%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0018",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0018, Visit 3.\nVitals: BP 118/67, HR 72, Temp 36.5C, SpO2 98%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0018",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0018, Visit 4.\nVitals: BP 125/84, HR 103, Temp 36.5C, SpO2 96%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0019, Visit 1.\nVitals: BP 112/71, HR 62, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0019, Visit 2.\nVitals: BP 140/81, HR 88, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 2,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0019, Visit 3.\nVitals: BP 117/88, HR 74, Temp 36.5C, SpO2 97%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0019, Visit 4.\nVitals: BP 136/80, HR 74, Temp 36.9C, SpO2 98%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0019, Visit 5.\nVitals: BP 132/91, HR 64, Temp 36.8C, SpO2 99%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 5,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0019, Visit 6.\nVitals: BP 131/73, HR 95, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 6,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0019, Visit 7.\nVitals: BP 124/79, HR 59, Temp 37.0C, SpO2 94%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0019",
+    "note_index": 7,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0019, Visit 8.\nVitals: BP 147/89, HR 60, Temp 36.7C, SpO2 97%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0020",
+    "note_index": 0,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0020, Visit 1.\nVitals: BP 140/90, HR 77, Temp 37.1C, SpO2 96%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0020",
+    "note_index": 1,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0020, Visit 2.\nVitals: BP 135/85, HR 63, Temp 35.9C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0020",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0020, Visit 3.\nVitals: BP 108/94, HR 79, Temp 36.6C, SpO2 98%.\nAllergies: Patient reports allergy to latex.\nMedications: Albuterol discontinued due to adverse effect.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0020",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0020, Visit 4.\nVitals: BP 139/69, HR 91, Temp 36.7C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0020",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0020, Visit 5.\nVitals: BP 121/65, HR 89, Temp 36.9C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0021",
+    "note_index": 0,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0021, Visit 1.\nVitals: BP 145/94, HR 88, Temp 37.2C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0021",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0021, Visit 2.\nVitals: BP 124/74, HR 61, Temp 36.8C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0021",
+    "note_index": 2,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0021, Visit 3.\nVitals: BP 128/79, HR 101, Temp 36.5C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0021",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0021, Visit 4.\nVitals: BP 150/93, HR 60, Temp 36.3C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0021",
+    "note_index": 4,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0021, Visit 5.\nVitals: BP 114/79, HR 104, Temp 36.1C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0021",
+    "note_index": 5,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0021, Visit 6.\nVitals: BP 109/73, HR 69, Temp 36.6C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0022",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0022, Visit 1.\nVitals: BP 149/75, HR 101, Temp 37.0C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly; Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0022",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0022, Visit 2.\nVitals: BP 143/85, HR 98, Temp 36.8C, SpO2 96%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly; Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0022",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0022, Visit 3.\nVitals: BP 120/82, HR 63, Temp 36.4C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly; Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0022",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0022, Visit 4.\nVitals: BP 129/90, HR 82, Temp 36.5C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly; Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0022",
+    "note_index": 4,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0022, Visit 5.\nVitals: BP 154/92, HR 87, Temp 36.6C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly; Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0022",
+    "note_index": 5,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0022, Visit 6.\nVitals: BP 121/74, HR 67, Temp 36.8C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Atorvastatin 20mg nightly; Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0022",
+    "note_index": 6,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0022, Visit 7.\nVitals: BP 139/78, HR 77, Temp 36.4C, SpO2 95%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Atorvastatin 20mg nightly; Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0023",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0023, Visit 1.\nVitals: BP 145/83, HR 99, Temp 36.7C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0023",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0023, Visit 2.\nVitals: BP 150/80, HR 91, Temp 36.5C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0023",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0023, Visit 3.\nVitals: BP 128/91, HR 61, Temp 37.4C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0023",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0023, Visit 4.\nVitals: BP 127/84, HR 83, Temp 36.9C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0023",
+    "note_index": 4,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0023, Visit 5.\nVitals: BP 110/94, HR 65, Temp 37.3C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0023",
+    "note_index": 5,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0023, Visit 6.\nVitals: BP 142/84, HR 74, Temp 36.3C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0024",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0024, Visit 1.\nVitals: BP 125/67, HR 95, Temp 37.2C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0024",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0024, Visit 2.\nVitals: BP 132/89, HR 70, Temp 37.0C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0024",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0024, Visit 3.\nVitals: BP 106/66, HR 75, Temp 37.0C, SpO2 96%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0024",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0024, Visit 4.\nVitals: BP 151/85, HR 93, Temp 36.9C, SpO2 98%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Albuterol 90mcg PRN; Atorvastatin 20mg nightly.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0025",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0025, Visit 1.\nVitals: BP 147/78, HR 58, Temp 36.9C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0025",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0025, Visit 2.\nVitals: BP 131/65, HR 93, Temp 36.7C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0025",
+    "note_index": 2,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0025, Visit 3.\nVitals: BP 138/72, HR 69, Temp 36.1C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0025",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0025, Visit 4.\nVitals: BP 143/90, HR 100, Temp 36.2C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Levothyroxine 75mcg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0026",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0026, Visit 1.\nVitals: BP 127/86, HR 77, Temp 37.4C, SpO2 98%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0026",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0026, Visit 2.\nVitals: BP 119/88, HR 77, Temp 36.8C, SpO2 94%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0026",
+    "note_index": 2,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0026, Visit 3.\nVitals: BP 114/94, HR 98, Temp 36.3C, SpO2 98%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0026",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0026, Visit 4.\nVitals: BP 124/79, HR 101, Temp 37.4C, SpO2 96%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0026",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0026, Visit 5.\nVitals: BP 110/75, HR 61, Temp 37.0C, SpO2 94%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Lisinopril discontinued due to adverse effect.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0026",
+    "note_index": 5,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0026, Visit 6.\nVitals: BP 105/74, HR 79, Temp 36.9C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0027",
+    "note_index": 0,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0027, Visit 1.\nVitals: BP 119/75, HR 100, Temp 36.3C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0027",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0027, Visit 2.\nVitals: BP 149/92, HR 72, Temp 36.0C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0027",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0027, Visit 3.\nVitals: BP 134/83, HR 88, Temp 36.6C, SpO2 99%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0027",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0027, Visit 4.\nVitals: BP 119/74, HR 66, Temp 37.5C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0027",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0027, Visit 5.\nVitals: BP 133/72, HR 95, Temp 36.7C, SpO2 97%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0028",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0028, Visit 1.\nVitals: BP 150/73, HR 95, Temp 36.7C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0028",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0028, Visit 2.\nVitals: BP 120/68, HR 78, Temp 36.7C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0028",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0028, Visit 3.\nVitals: BP 130/93, HR 78, Temp 37.1C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0028",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0028, Visit 4.\nVitals: BP 141/68, HR 71, Temp 36.1C, SpO2 94%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0028",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0028, Visit 5.\nVitals: BP 108/94, HR 79, Temp 36.7C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0028",
+    "note_index": 5,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0028, Visit 6.\nVitals: BP 107/66, HR 98, Temp 36.8C, SpO2 94%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0029",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0029, Visit 1.\nVitals: BP 112/65, HR 71, Temp 36.5C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Levothyroxine 75mcg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0029",
+    "note_index": 1,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0029, Visit 2.\nVitals: BP 105/68, HR 81, Temp 36.4C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Levothyroxine 75mcg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0029",
+    "note_index": 2,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0029, Visit 3.\nVitals: BP 125/77, HR 83, Temp 36.5C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Levothyroxine 75mcg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0029",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0029, Visit 4.\nVitals: BP 118/71, HR 73, Temp 36.1C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Levothyroxine 75mcg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0029",
+    "note_index": 4,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0029, Visit 5.\nVitals: BP 148/85, HR 73, Temp 36.9C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Levothyroxine 75mcg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0029",
+    "note_index": 5,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0029, Visit 6.\nVitals: BP 151/79, HR 60, Temp 36.5C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Levothyroxine 75mcg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0029",
+    "note_index": 6,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0029, Visit 7.\nVitals: BP 114/69, HR 86, Temp 36.7C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Atorvastatin 20mg nightly; Levothyroxine 75mcg daily.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0030",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0030, Visit 1.\nVitals: BP 128/72, HR 62, Temp 36.5C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0030",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0030, Visit 2.\nVitals: BP 147/79, HR 58, Temp 37.1C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0030",
+    "note_index": 2,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0030, Visit 3.\nVitals: BP 127/69, HR 100, Temp 36.5C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0030",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0030, Visit 4.\nVitals: BP 117/72, HR 101, Temp 36.5C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Metformin discontinued due to adverse effect.\nAssessment: Patient with history of chronic kidney disease stage 2, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0031",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0031, Visit 1.\nVitals: BP 119/71, HR 82, Temp 37.0C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0031",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0031, Visit 2.\nVitals: BP 108/90, HR 59, Temp 36.3C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0031",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0031, Visit 3.\nVitals: BP 140/69, HR 88, Temp 37.3C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0031",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0031, Visit 4.\nVitals: BP 141/89, HR 72, Temp 36.9C, SpO2 94%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0031",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0031, Visit 5.\nVitals: BP 116/68, HR 94, Temp 36.5C, SpO2 94%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0031",
+    "note_index": 5,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0031, Visit 6.\nVitals: BP 113/88, HR 81, Temp 36.4C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0031",
+    "note_index": 6,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0031, Visit 7.\nVitals: BP 151/65, HR 84, Temp 37.1C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Metformin 500mg BID; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0032",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0032, Visit 1.\nVitals: BP 107/78, HR 85, Temp 37.0C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Albuterol 90mcg PRN; Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0032",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0032, Visit 2.\nVitals: BP 153/90, HR 66, Temp 37.1C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Albuterol 90mcg PRN; Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0032",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0032, Visit 3.\nVitals: BP 116/90, HR 99, Temp 36.8C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Albuterol 90mcg PRN; Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0032",
+    "note_index": 3,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0032, Visit 4.\nVitals: BP 114/81, HR 82, Temp 36.9C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Albuterol discontinued due to adverse effect.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0032",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0032, Visit 5.\nVitals: BP 141/87, HR 84, Temp 36.8C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Albuterol 90mcg PRN; Metformin 500mg BID.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0033, Visit 1.\nVitals: BP 126/77, HR 102, Temp 36.9C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0033, Visit 2.\nVitals: BP 124/69, HR 90, Temp 36.9C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0033, Visit 3.\nVitals: BP 118/70, HR 90, Temp 36.5C, SpO2 95%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0033, Visit 4.\nVitals: BP 128/91, HR 92, Temp 36.8C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 4,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0033, Visit 5.\nVitals: BP 125/80, HR 62, Temp 36.0C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 5,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0033, Visit 6.\nVitals: BP 144/93, HR 84, Temp 36.5C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 6,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0033, Visit 7.\nVitals: BP 139/90, HR 98, Temp 36.7C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0033",
+    "note_index": 7,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0033, Visit 8.\nVitals: BP 115/77, HR 92, Temp 36.7C, SpO2 95%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of hypothyroidism, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0034, Visit 1.\nVitals: BP 120/75, HR 86, Temp 37.1C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0034, Visit 2.\nVitals: BP 105/83, HR 85, Temp 36.7C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0034, Visit 3.\nVitals: BP 114/75, HR 75, Temp 36.9C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0034, Visit 4.\nVitals: BP 121/69, HR 72, Temp 36.2C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0034, Visit 5.\nVitals: BP 152/86, HR 69, Temp 36.4C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 5,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0034, Visit 6.\nVitals: BP 134/91, HR 74, Temp 37.0C, SpO2 95%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 6,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0034, Visit 7.\nVitals: BP 114/79, HR 82, Temp 36.6C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0034",
+    "note_index": 7,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0034, Visit 8.\nVitals: BP 111/66, HR 58, Temp 37.0C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0035",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0035, Visit 1.\nVitals: BP 148/88, HR 100, Temp 37.1C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0035",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0035, Visit 2.\nVitals: BP 122/93, HR 85, Temp 36.9C, SpO2 94%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0035",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0035, Visit 3.\nVitals: BP 120/71, HR 83, Temp 36.0C, SpO2 98%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0035",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0035, Visit 4.\nVitals: BP 142/83, HR 76, Temp 36.7C, SpO2 97%.\nAllergies: Patient reports allergy to shellfish.\nMedications: Current medications: Warfarin 5mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0035",
+    "note_index": 4,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0035, Visit 5.\nVitals: BP 117/78, HR 65, Temp 37.1C, SpO2 96%.\nAllergies: Patient reports allergy to sulfa drugs.\nMedications: Current medications: Warfarin 5mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of essential hypertension, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0036",
+    "note_index": 0,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0036, Visit 1.\nVitals: BP 143/66, HR 67, Temp 36.6C, SpO2 96%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily; Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0036",
+    "note_index": 1,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0036, Visit 2.\nVitals: BP 116/91, HR 92, Temp 36.8C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily; Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0036",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0036, Visit 3.\nVitals: BP 147/83, HR 66, Temp 36.9C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily; Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0036",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0036, Visit 4.\nVitals: BP 114/72, HR 99, Temp 37.1C, SpO2 98%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily; Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0036",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0036, Visit 5.\nVitals: BP 148/87, HR 73, Temp 37.0C, SpO2 98%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily; Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0036",
+    "note_index": 5,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0036, Visit 6.\nVitals: BP 121/72, HR 71, Temp 36.5C, SpO2 94%.\nAllergies: Patient reports allergy to latex.\nMedications: Current medications: Levothyroxine 75mcg daily; Lisinopril 10mg daily.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0037",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0037, Visit 1.\nVitals: BP 124/81, HR 96, Temp 36.8C, SpO2 96%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0037",
+    "note_index": 1,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0037, Visit 2.\nVitals: BP 111/70, HR 102, Temp 37.1C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0037",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0037, Visit 3.\nVitals: BP 112/69, HR 75, Temp 36.5C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0037",
+    "note_index": 3,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0037, Visit 4.\nVitals: BP 117/91, HR 59, Temp 37.1C, SpO2 94%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Albuterol 90mcg PRN.\nAssessment: Patient with history of hyperlipidemia, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 0,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0038, Visit 1.\nVitals: BP 131/84, HR 66, Temp 35.9C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 1,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0038, Visit 2.\nVitals: BP 145/87, HR 75, Temp 36.9C, SpO2 96%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 2,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0038, Visit 3.\nVitals: BP 151/85, HR 74, Temp 36.6C, SpO2 99%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 3,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0038, Visit 4.\nVitals: BP 107/88, HR 88, Temp 36.8C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 4,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0038, Visit 5.\nVitals: BP 144/89, HR 67, Temp 36.8C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 5,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0038, Visit 6.\nVitals: BP 119/84, HR 93, Temp 36.4C, SpO2 94%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 6,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0038, Visit 7.\nVitals: BP 119/91, HR 60, Temp 37.1C, SpO2 98%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0038",
+    "note_index": 7,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0038, Visit 8.\nVitals: BP 126/69, HR 95, Temp 36.9C, SpO2 97%.\nAllergies: Patient reports allergy to penicillin.\nMedications: Current medications: Warfarin 5mg daily.\nAssessment: Patient with history of asthma, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0039",
+    "note_index": 0,
+    "note_type": "Admission Note",
+    "text": "Admission Note \u2014 Patient PT0039, Visit 1.\nVitals: BP 108/79, HR 86, Temp 36.3C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0039",
+    "note_index": 1,
+    "note_type": "Discharge Summary",
+    "text": "Discharge Summary \u2014 Patient PT0039, Visit 2.\nVitals: BP 113/67, HR 89, Temp 36.9C, SpO2 97%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0039",
+    "note_index": 2,
+    "note_type": "Progress Note",
+    "text": "Progress Note \u2014 Patient PT0039, Visit 3.\nVitals: BP 154/78, HR 71, Temp 36.7C, SpO2 99%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  },
+  {
+    "patient_id": "PT0039",
+    "note_index": 3,
+    "note_type": "Follow-up Visit",
+    "text": "Follow-up Visit \u2014 Patient PT0039, Visit 4.\nVitals: BP 137/70, HR 72, Temp 37.2C, SpO2 98%.\nAllergies: No known drug allergies (NKDA).\nMedications: Current medications: Lisinopril 10mg daily; Atorvastatin 20mg nightly.\nAssessment: Patient with history of atrial fibrillation, clinically stable at this visit.\nPlan: Continue current management, follow up as scheduled."
+  }
+]

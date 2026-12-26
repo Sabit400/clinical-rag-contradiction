@@ -1,0 +1,200 @@
+[
+  {
+    "patient_id": "PT0000",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'shellfish'; note 3 states 'latex'.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0001",
+    "type": "medication",
+    "description": "Note 0 lists 'Lisinopril 10mg daily' as active; note 3 states it was discontinued.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0002",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'latex'; note 7 states 'shellfish'.",
+    "note_indices": [
+      0,
+      7
+    ]
+  },
+  {
+    "patient_id": "PT0005",
+    "type": "medication",
+    "description": "Note 0 lists 'Levothyroxine 75mcg daily' as active; note 4 states it was discontinued.",
+    "note_indices": [
+      0,
+      4
+    ]
+  },
+  {
+    "patient_id": "PT0009",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'penicillin'; note 5 states 'sulfa drugs'.",
+    "note_indices": [
+      0,
+      5
+    ]
+  },
+  {
+    "patient_id": "PT0010",
+    "type": "medication",
+    "description": "Note 0 lists 'Warfarin 5mg daily' as active; note 1 states it was discontinued.",
+    "note_indices": [
+      0,
+      1
+    ]
+  },
+  {
+    "patient_id": "PT0011",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'no known drug allergies'; note 3 states 'shellfish'.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0012",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'penicillin'; note 3 states 'latex'.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0013",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'shellfish'; note 6 states 'latex'.",
+    "note_indices": [
+      0,
+      6
+    ]
+  },
+  {
+    "patient_id": "PT0014",
+    "type": "medication",
+    "description": "Note 0 lists 'Lisinopril 10mg daily' as active; note 5 states it was discontinued.",
+    "note_indices": [
+      0,
+      5
+    ]
+  },
+  {
+    "patient_id": "PT0015",
+    "type": "medication",
+    "description": "Note 0 lists 'Metformin 500mg BID' as active; note 6 states it was discontinued.",
+    "note_indices": [
+      0,
+      6
+    ]
+  },
+  {
+    "patient_id": "PT0020",
+    "type": "medication",
+    "description": "Note 0 lists 'Albuterol 90mcg PRN' as active; note 2 states it was discontinued.",
+    "note_indices": [
+      0,
+      2
+    ]
+  },
+  {
+    "patient_id": "PT0022",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'latex'; note 6 states 'shellfish'.",
+    "note_indices": [
+      0,
+      6
+    ]
+  },
+  {
+    "patient_id": "PT0025",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'no known drug allergies'; note 3 states 'penicillin'.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0026",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'sulfa drugs'; note 5 states 'no known drug allergies'.",
+    "note_indices": [
+      0,
+      5
+    ]
+  },
+  {
+    "patient_id": "PT0026",
+    "type": "medication",
+    "description": "Note 0 lists 'Lisinopril 10mg daily' as active; note 4 states it was discontinued.",
+    "note_indices": [
+      0,
+      4
+    ]
+  },
+  {
+    "patient_id": "PT0030",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'no known drug allergies'; note 3 states 'penicillin'.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0030",
+    "type": "medication",
+    "description": "Note 0 lists 'Metformin 500mg BID' as active; note 3 states it was discontinued.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0031",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'no known drug allergies'; note 6 states 'penicillin'.",
+    "note_indices": [
+      0,
+      6
+    ]
+  },
+  {
+    "patient_id": "PT0032",
+    "type": "medication",
+    "description": "Note 0 lists 'Albuterol 90mcg PRN' as active; note 3 states it was discontinued.",
+    "note_indices": [
+      0,
+      3
+    ]
+  },
+  {
+    "patient_id": "PT0033",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'penicillin'; note 7 states 'latex'.",
+    "note_indices": [
+      0,
+      7
+    ]
+  },
+  {
+    "patient_id": "PT0035",
+    "type": "allergy",
+    "description": "Note 0 states allergy status as 'shellfish'; note 4 states 'sulfa drugs'.",
+    "note_indices": [
+      0,
+      4
+    ]
+  }
+]

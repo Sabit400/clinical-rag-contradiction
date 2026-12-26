@@ -1,0 +1,23 @@
+{
+  "n_ground_truth_contradictions": 22,
+  "n_predicted_flags": 20,
+  "true_positives": 20,
+  "false_positives": 0,
+  "false_negatives": 2,
+  "precision_patient_type_level": 1.0,
+  "recall_patient_type_level": 0.9091,
+  "f1_patient_type_level": 0.9524,
+  "precision_exact_note_pair": 0.65,
+  "recall_exact_note_pair": 0.5909,
+  "false_positive_examples": [],
+  "false_negative_examples": [
+    {
+      "patient_id": "PT0001",
+      "type": "medication"
+    },
+    {
+      "patient_id": "PT0030",
+      "type": "medication"
+    }
+  ]
+}
