@@ -13,7 +13,7 @@ This corpus is entirely SYNTHETIC and FICTIONAL. No real patient data,
 real clinical records, or real institution's data is used or represented.
 Patient identifiers, names, and note content are generated programmatically.
 
-Author: Sabit Md Asad (project pipeline authored with Claude)
+Author: Sabit Md Asad
 """
 
 import json
